@@ -1,0 +1,26 @@
+[
+  {
+    "order_id": 1,
+    "issue_type": "refund_request",
+    "price": 499.0,
+    "delivered": false,
+    "customer_history": "good",
+    "difficulty": "easy"
+  },
+  {
+    "order_id": 2,
+    "issue_type": "refund_request",
+    "price": 1999.0,
+    "delivered": true,
+    "customer_history": "neutral",
+    "difficulty": "medium"
+  },
+  {
+    "order_id": 3,
+    "issue_type": "fraud_suspected",
+    "price": 10000.0,
+    "delivered": true,
+    "customer_history": "suspicious",
+    "difficulty": "hard"
+  }
+]

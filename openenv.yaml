@@ -1,0 +1,32 @@
+name: ecommerce-order-env
+version: 1.0
+
+environment:
+  entry_point: env.environment:EcommerceEnv
+
+observation_space:
+  type: dict
+  fields:
+    issue: string
+    price: float
+    delivered: boolean
+    history: list[string]
+    steps: int
+
+action_space:
+  type: dict
+  fields:
+    type: string
+    message: string
+
+tasks:
+  - name: refund_simple
+    difficulty: easy
+  - name: refund_with_validation
+    difficulty: medium
+  - name: fraud_or_edge_case
+    difficulty: hard
+
+reward:
+  type: dense
+  description: Balances correctness, policy compliance, and efficiency

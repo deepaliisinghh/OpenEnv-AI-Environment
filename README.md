@@ -3,7 +3,7 @@ title: OpenEnv AI Environment
 emoji: 🤖
 colorFrom: blue
 colorTo: green
-sdk: docker
+sdk: gradio
 sdk_version: "latest"
 app_file: app.py
 pinned: false
